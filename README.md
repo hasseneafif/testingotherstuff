@@ -40,3 +40,4 @@ A second repo for trying out GitHub workflows.
 - Log update 33
 - Log update 34
 - Log update 35
+- Log update 36
