@@ -12,3 +12,4 @@ A second repo for trying out GitHub workflows.
 - Log update 5
 - Log update 6
 - Log update 7
+- Log update 8
